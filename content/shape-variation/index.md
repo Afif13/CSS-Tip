@@ -52,6 +52,20 @@ To get the cutout version, add `inset(0)` to the previous code.
 
 If combined with [`border-area`](/background-clip/), we can have a gradient coloration:
 
+```css
+.border-only {
+  border-shape: shape(/* you shape code */);
+  border: 10px solid #0000;
+  background: linear-gradient(#0077b6,#f4a261) border-area
+}
+
+.cutout {
+  border-shape: inset(0) shape(/* you shape code */);
+  border: 10px solid #0000;
+  background: linear-gradient(#0077b6,#f4a261) border-area
+}
+```
+
 <p class="codepen" data-theme-id="39604" data-height="400" data-pen-title="Three shape variations using border-shape" data-preview="true" data-version="2" data-default-tab="result" data-slug-hash="ByROvqb" data-user="t_afif" style="height: 400px; box-sizing: border-box; display: flex; align-items: center; justify-content: center; border: 2px solid; margin: 1em 0; padding: 1em;">
   <span>See the Pen <a href="https://codepen.io/editor/t_afif/pen/01a216ec-08e6-7e4e-8f39-fe6ee2a359d5">
   Three shape variations using border-shape</a> by Temani Afif (<a href="https://codepen.io/t_afif">@t_afif</a>)
