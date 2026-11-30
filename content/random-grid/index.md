@@ -6,11 +6,11 @@ date: 2026-11-30
 tags: posts
 ---
 
-Get tired of the classic and boring CSS grids with rectangles? Let's `random()` the shapes and create mosaic style grids.
+Tired of classic and boring CSS grids with rectangles? Let's `random()` the shapes and create mosaic-style grids.
 
 {% image "./image.png", "A CSS-only grid with random shapes" %}
 
-Cool demos powerd but modern CSS features.
+Cool demos powered by modern CSS features. Refresh to get a new layout!
 
 ### 2x1 Grid
 
