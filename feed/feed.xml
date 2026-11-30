@@ -28,9 +28,9 @@
 		<link href="https://css-tip.com/random-grid/"/>
 		<updated>2026-11-30T00:00:00Z</updated>
 		<id>https://css-tip.com/random-grid/</id>
-		<content type="html"><![CDATA[ <p>Get tired of the classic and boring CSS grids with rectangles? Let's <code>random()</code> the shapes and create mosaic style grids.</p>
+		<content type="html"><![CDATA[ <p>Tired of classic and boring CSS grids with rectangles? Let's <code>random()</code> the shapes and create mosaic-style grids.</p>
 <p><picture><source type="image/avif" srcset="/img/Y1_TJQH1uO-1104.avif 1104w"><source type="image/webp" srcset="/img/Y1_TJQH1uO-1104.webp 1104w"><img alt="A CSS-only grid with random shapes" loading="lazy" decoding="async" src="/img/Y1_TJQH1uO-1104.png" width="1104" height="468"></picture></p>
-<p>Cool demos powerd but modern CSS features.</p>
+<p>Cool demos powered by modern CSS features. Refresh to get a new layout!</p>
 <h3 id="2x1-grid" tabindex="-1">2x1 Grid <a class="header-anchor" href="#2x1-grid">#</a></h3>
  <p><a href="https://css-tip.com/random-grid/">Read more</a></p> ]]></content>
 	</entry>
