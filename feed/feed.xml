@@ -4,7 +4,7 @@
 	<subtitle>The best place to keep up to date with the new CSS features. Daily CSS tips and tricks to become a better web developer.</subtitle>
 	<link href="https://css-tip.com/feed/feed.xml" rel="self"/>
 	<link href="https://css-tip.com/"/>
-	<updated>2026-11-17T00:00:00Z</updated>
+	<updated>2026-11-30T00:00:00Z</updated>
 	<id>https://css-tip.com/</id>
 	<author>
 		<name>Temani Afif</name>
@@ -21,6 +21,18 @@
 <p>Which property is for vertical alignment? <code>align-content</code> or <code>align-items</code>? Where should I add <code>display: flex</code>? Let’s add it everywhere! A height? Why do I need to define a height!? Maybe I should try with <code>display: grid</code>?</p>
 <p>It’s time to clear all the confusion! Through this exploration, you will understand the logic behind all the alignment properties and how they work in each layout. It’s not another article about centering, we are going beyond!</p>
  <p><a href="https://css-tip.com/explore/alignment/">Read more</a></p> ]]></content>
+	</entry>
+	
+	<entry>
+		<title>CSS Grid of Random Shapes (Mosaic Style)</title>
+		<link href="https://css-tip.com/random-grid/"/>
+		<updated>2026-11-30T00:00:00Z</updated>
+		<id>https://css-tip.com/random-grid/</id>
+		<content type="html"><![CDATA[ <p>Get tired of the classic and boring CSS grids with rectangles? Let's <code>random()</code> the shapes and create mosaic style grids.</p>
+<p><picture><source type="image/avif" srcset="/img/Y1_TJQH1uO-1104.avif 1104w"><source type="image/webp" srcset="/img/Y1_TJQH1uO-1104.webp 1104w"><img alt="A CSS-only grid with random shapes" loading="lazy" decoding="async" src="/img/Y1_TJQH1uO-1104.png" width="1104" height="468"></picture></p>
+<p>Cool demos powerd but modern CSS features.</p>
+<h3 id="2x1-grid" tabindex="-1">2x1 Grid <a class="header-anchor" href="#2x1-grid">#</a></h3>
+ <p><a href="https://css-tip.com/random-grid/">Read more</a></p> ]]></content>
 	</entry>
 	
 	<entry>
