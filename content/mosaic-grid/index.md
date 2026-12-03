@@ -6,7 +6,7 @@ date: 2026-12-03
 tags: posts
 ---
 
-Improving [the previous implementation](/random-grid/) of mosaic grids with a responsive version that works with any number of elements. Powered by `random()`, `ident()`, `border-shape`, `sibling-*()` functions, and more!
+Improving [the previous mosaic grid implementation](/random-grid/) with a responsive version that works with any number of elements. Powered by `random()`, `ident()`, `border-shape`, `sibling-*()` functions, and more!
 
 {% image "./image.png", "A CSS-only responsive grid of irregular shapes" %}
 
