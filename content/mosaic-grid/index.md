@@ -103,4 +103,12 @@ img {
   Random &amp; Responsive mosaic grid II</a> by Temani Afif (<a href="https://codepen.io/t_afif">@t_afif</a>)
   on <a href="https://codepen.io">CodePen</a>.</span>
 </p>
+
+Another idea with an entry effect
+
+<p class="codepen" data-theme-id="39604" data-height="700" data-pen-title="Random &amp;amp; Responsive mosaic grid with entry effect" data-preview="true" data-version="2" data-default-tab="result" data-slug-hash="RNVdrqa" data-user="t_afif" style="height: 700px; box-sizing: border-box; display: flex; align-items: center; justify-content: center; border: 2px solid; margin: 1em 0; padding: 1em;">
+  <span>See the Pen <a href="https://codepen.io/editor/t_afif/pen/01a24b07-acb4-7386-b604-c26678f4315e">
+  Random &amp; Responsive mosaic grid with entry effect</a> by Temani Afif (<a href="https://codepen.io/t_afif">@t_afif</a>)
+  on <a href="https://codepen.io">CodePen</a>.</span>
+</p>
 <script async src="https://public.codepenassets.com/embed/index.js"></script>
