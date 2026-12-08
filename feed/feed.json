@@ -19,6 +19,14 @@
 		}
 		,
 		{
+			"id": "https://css-tip.com/advent-calendar/",
+			"url": "https://css-tip.com/advent-calendar/",
+			"title": "A Random Advent Calendar",
+			"content_html": "<p>The <a href=\"https://css-tip.com/mosaic-grid/\">random mosaic gallery</a> is the perfect design to create a fancy advent calendar!</p>\n<p><picture><source type=\"image/avif\" srcset=\"https://css-tip.com/img/HfmLfjhEnF-984.avif 984w\"><source type=\"image/webp\" srcset=\"https://css-tip.com/img/HfmLfjhEnF-984.webp 984w\"><img alt=\"A CSS-only advent calender\" loading=\"lazy\" decoding=\"async\" src=\"https://css-tip.com/img/HfmLfjhEnF-984.png\" width=\"984\" height=\"501\"></picture></p>\n<p class=\"codepen\" data-theme-id=\"39604\" data-height=\"800\" data-pen-title=\"Random Advent Calendar\" data-preview=\"true\" data-version=\"2\" data-default-tab=\"result\" data-slug-hash=\"MYmxXXd\" data-user=\"t_afif\" style=\"height: 800px; box-sizing: border-box; display: flex; align-items: center; justify-content: center; border: 2px solid; margin: 1em 0; padding: 1em;\">\n  <span>See the Pen <a href=\"https://codepen.io/editor/t_afif/pen/01a25512-f15c-7b3e-a6b0-120c25f55623\">\n  Random Advent Calendar</a> by Temani Afif (<a href=\"https://codepen.io/t_afif\">@t_afif</a>)\n  on <a href=\"https://codepen.io\">CodePen</a>.</span>\n</p>\n<script async=\"\" src=\"https://public.codepenassets.com/embed/index.js\"></script>\n",
+			"date_published": "2026-12-08T00:00:00Z"
+		}
+		,
+		{
 			"id": "https://css-tip.com/mosaic-grid/",
 			"url": "https://css-tip.com/mosaic-grid/",
 			"title": "Responsive Mosaic Grid using Modern CSS",
