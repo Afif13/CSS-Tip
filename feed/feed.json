@@ -19,6 +19,14 @@
 		}
 		,
 		{
+			"id": "https://css-tip.com/random-range-slider/",
+			"url": "https://css-tip.com/random-range-slider/",
+			"title": "Custom Range Slider with a Random Default Value",
+			"content_html": "<p>What if we turn the range slider's default value into a random one? Surprise your visitors with a dynamic range slider that shows a different value on each page load!</p>\n<p><picture><source type=\"image/avif\" srcset=\"https://css-tip.com/img/TAgJ4dldpA-629.avif 629w\"><source type=\"image/webp\" srcset=\"https://css-tip.com/img/TAgJ4dldpA-629.webp 629w\"><img alt=\"Custom range slider\" loading=\"lazy\" decoding=\"async\" src=\"https://css-tip.com/img/TAgJ4dldpA-629.png\" width=\"629\" height=\"335\"></picture></p>\n<p>Another experiment using <code>random()</code> and modern features.</p>\n<p class=\"codepen\" data-theme-id=\"39604\" data-height=\"550\" data-pen-title=\"Custom Range Slider with Random Value\" data-preview=\"true\" data-version=\"2\" data-default-tab=\"result\" data-slug-hash=\"QwvRNga\" data-user=\"t_afif\" style=\"height: 550px; box-sizing: border-box; display: flex; align-items: center; justify-content: center; border: 2px solid; margin: 1em 0; padding: 1em;\">\n  <span>See the Pen <a href=\"https://codepen.io/editor/t_afif/pen/01a2743b-0c9e-7018-8aef-eebb91c2ab0c\">\n  Custom Range Slider with Random Value</a> by Temani Afif (<a href=\"https://codepen.io/t_afif\">@t_afif</a>)\n  on <a href=\"https://codepen.io\">CodePen</a>.</span>\n</p>\n<script async=\"\" src=\"https://public.codepenassets.com/embed/index.js\"></script>\n<p>⚠️ Use with caution or don't use it at all!</p>\n<p>What you see is only a CSS illusion, and the default value is kept the same behind the scenes. Reading it using JS (before updating the slider) will reveal the real default value. It works well once once you update the slider.</p>\n",
+			"date_published": "2026-12-14T00:00:00Z"
+		}
+		,
+		{
 			"id": "https://css-tip.com/advent-calendar/",
 			"url": "https://css-tip.com/advent-calendar/",
 			"title": "A Random Advent Calendar",
